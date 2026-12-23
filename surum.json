@@ -1,7 +1,7 @@
 {
-  "kod": 8,
-  "ad": "0.6",
-  "dosya": "SahaBizim-Yayin-v0.6.apk",
-  "sha256": "3e57ecbf47e9bd352661cbd41941a3f79265cbae87a2e5420bbafd82a2198cf3",
-  "notlar": "Devre arasında yayının altında ilk yarı özeti: takımlar, skor, gol dakikaları ve sahabizim.tr"
+  "kod": 9,
+  "ad": "0.7",
+  "dosya": "SahaBizim-Yayin-v0.7.apk",
+  "sha256": "5456106a762dbed71083a0db2c85e79cd0e998e1df0d56dd4cd28ba46a0850b0",
+  "notlar": "Yayına kapak resmi ve video açıklaması kendiliğinden eklenir. Devre arasında gol düğmeleri kapalı. Maçı bitirince geri almak için 15 saniye var."
 }
