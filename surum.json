@@ -1,7 +1,7 @@
 {
-  "kod": 7,
-  "ad": "0.5",
-  "dosya": "SahaBizim-Yayin-v0.5.apk",
-  "sha256": "d023986c92922914d939414be4c6fd96c8289283f2402d219e57f5e680c8946b",
-  "notlar": "Maç bitince yayında kapanış ekranı: iki takımın logosu, son skor ve sahabizim.tr"
+  "kod": 8,
+  "ad": "0.6",
+  "dosya": "SahaBizim-Yayin-v0.6.apk",
+  "sha256": "3e57ecbf47e9bd352661cbd41941a3f79265cbae87a2e5420bbafd82a2198cf3",
+  "notlar": "Devre arasında yayının altında ilk yarı özeti: takımlar, skor, gol dakikaları ve sahabizim.tr"
 }
