@@ -1,7 +1,7 @@
 {
-  "kod": 6,
-  "ad": "0.4",
-  "dosya": "SahaBizim-Yayin-v0.4.apk",
-  "sha256": "3d5b75e54d3a81b213ee16fd73d2847dd3b1b402b716b26943124eb6cefa6169",
-  "notlar": "Maçı bitirmeyi 10 saniye içinde geri alma, internet hızı ölçümü, devre arası yazısı, tasarım düzeltmeleri"
+  "kod": 7,
+  "ad": "0.5",
+  "dosya": "SahaBizim-Yayin-v0.5.apk",
+  "sha256": "d023986c92922914d939414be4c6fd96c8289283f2402d219e57f5e680c8946b",
+  "notlar": "Maç bitince yayında kapanış ekranı: iki takımın logosu, son skor ve sahabizim.tr"
 }
