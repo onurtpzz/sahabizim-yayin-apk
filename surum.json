@@ -1,7 +1,7 @@
 {
-  "kod": 5,
-  "ad": "0.3.1",
-  "dosya": "SahaBizim-Yayin-v0.3.1.apk",
-  "sha256": "9e0afe0465cdd0e889c4308982229b074242a4e2cf8b80c74896b233010c742d",
-  "notlar": "Zayıf internette maç sonu daha sağlam. Yeni maçta eski takımlar ekranda kalmaz."
+  "kod": 6,
+  "ad": "0.4",
+  "dosya": "SahaBizim-Yayin-v0.4.apk",
+  "sha256": "3d5b75e54d3a81b213ee16fd73d2847dd3b1b402b716b26943124eb6cefa6169",
+  "notlar": "Maçı bitirmeyi 10 saniye içinde geri alma, internet hızı ölçümü, devre arası yazısı, tasarım düzeltmeleri"
 }
