@@ -1,7 +1,7 @@
 {
-  "kod": 9,
-  "ad": "0.7",
-  "dosya": "SahaBizim-Yayin-v0.7.apk",
-  "sha256": "5456106a762dbed71083a0db2c85e79cd0e998e1df0d56dd4cd28ba46a0850b0",
-  "notlar": "Yayına kapak resmi ve video açıklaması kendiliğinden eklenir. Devre arasında gol düğmeleri kapalı. Maçı bitirince geri almak için 15 saniye var."
+  "kod": 10,
+  "ad": "0.8",
+  "dosya": "SahaBizim-Yayin-v0.8.apk",
+  "sha256": "851521c68f97490f39dd8f8da3a831bed47b85867eb0fc7d389c399356e66ecd",
+  "notlar": "Maç sonucu artık internet kopsa da siteye gider. Gol süreleri tabeladaki süreyle aynı."
 }
