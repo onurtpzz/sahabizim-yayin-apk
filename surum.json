@@ -1,7 +1,7 @@
 {
-  "kod": 10,
-  "ad": "0.8",
-  "dosya": "SahaBizim-Yayin-v0.8.apk",
-  "sha256": "851521c68f97490f39dd8f8da3a831bed47b85867eb0fc7d389c399356e66ecd",
-  "notlar": "Maç sonucu artık internet kopsa da siteye gider. Gol süreleri tabeladaki süreyle aynı."
+  "kod": 11,
+  "ad": "0.9",
+  "dosya": "SahaBizim-Yayin-v0.9.apk",
+  "sha256": "9826f163e861bd1b15823495fabc650237a77f9e73191ace4512c4858babdac5",
+  "notlar": "Bekleme ekranı, izleyici sayısı ve yorumlar, kamera ayarları"
 }
