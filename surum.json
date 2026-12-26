@@ -1,7 +1,7 @@
 {
-  "kod": 11,
-  "ad": "0.9",
-  "dosya": "SahaBizim-Yayin-v0.9.apk",
-  "sha256": "9826f163e861bd1b15823495fabc650237a77f9e73191ace4512c4858babdac5",
-  "notlar": "Bekleme ekranı, izleyici sayısı ve yorumlar, kamera ayarları"
+  "kod": 12,
+  "ad": "1.0",
+  "dosya": "SahaBizim-Yayin-v1.0.apk",
+  "sha256": "40693a005e6bcf25786cc76ee75e57e262212b397509e621efd3e18579b2e36b",
+  "notlar": "Gol efektleri, takım renkleri, sadeleşen çekim ekranı, akıcı tabela"
 }
